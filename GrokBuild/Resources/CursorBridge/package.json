@@ -8,6 +8,6 @@
     "node": ">=22.13.0"
   },
   "dependencies": {
-    "@cursor/sdk": "^1.0.24"
+    "@cursor/sdk": "^1.7.0"
   }
 }
