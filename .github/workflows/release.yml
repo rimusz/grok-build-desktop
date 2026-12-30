@@ -78,7 +78,7 @@ jobs:
       # Only import cert and set identity for notarized builds
       - name: Import Apple Certificate (notarized only)
         if: steps.config.outputs.notarized == 'true'
-        uses: apple-actions/import-codesign-certs@v3
+        uses: apple-actions/import-codesign-certs@v7
         with:
           p12-file-base64: ${{ secrets.MACOS_CERTIFICATE }}
           p12-password: ${{ secrets.MACOS_CERTIFICATE_PWD }}
